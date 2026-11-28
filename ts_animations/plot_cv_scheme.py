@@ -1,8 +1,12 @@
 """Auto-split from legacy monolithic script."""
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Rectangle
+
+plt.style.use(Path(__file__).resolve().parent.parent / "article.mplstyle")
 
 
 def plot_cv_scheme(cv_type="expanding", n_splits=4):
