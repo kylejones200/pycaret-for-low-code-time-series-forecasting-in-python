@@ -18,24 +18,27 @@ Medium article: [PyCaret for Low-Code Time Series Forecasting in Python](https:/
 
 ```
 .
-├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # PyCaret forecasting functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files
-└── images/            # Generated plots and figures
+├── README.md
+├── article.md                     # The article as published
+├── 2025-01-17_PyCaret-for-Low-Code-Time-Series-Forecasting-in-Python-d3ceca00c2b5.py  # Article example
+├── PyCaret for Low-Code Time Series Forecasting in Python.ipynb   # Companion notebook (+ .py export)
+├── annimations_and_pycaret.ipynb  # Animation notebooks (+ .py exports)
+├── ts_animations/                 # Animation classes split from the notebooks
+├── legacy/                        # Original single-file animation script
+├── article.mplstyle               # Shared matplotlib style
+├── pyproject.toml / uv.lock       # Dependencies
+└── tests/                         # Smoke tests
 ```
 
-## Configuration
+## Quick start
 
-Edit `config.yaml` to customize:
-- Data source or synthetic generation
-- PyCaret settings (train_size, compare_models, create_model)
-- Output settings
+```bash
+uv sync
+uv run --with jupyter jupyter lab
+```
+
+Open the companion notebook `PyCaret for Low-Code Time Series Forecasting in Python.ipynb` or the animation
+notebooks. Plotting code loads `article.mplstyle` for a consistent figure style.
 
 ## PyCaret Features
 
