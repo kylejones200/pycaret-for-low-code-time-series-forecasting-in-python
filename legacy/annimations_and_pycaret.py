@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -20,6 +22,8 @@ from pycaret.time_series import (
     tune_model,
 )
 from statsmodels.tsa.api import VAR
+
+plt.style.use(Path(__file__).resolve().parent.parent / "article.mplstyle")
 
 
 class ARCHVisualizer:

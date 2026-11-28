@@ -298,8 +298,6 @@ python-dateutil==2.9.0.post0
     #   pandas
 pytz==2026.2
     # via pandas
-pyyaml==6.0.3
-    # via pycaret-for-low-code-time-series-forecasting-in-py
 referencing==0.37.0
     # via
     #   jsonschema
